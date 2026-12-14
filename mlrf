@@ -1,0 +1,5 @@
+#!/bin/sh
+# Run the MPhiRF decision procedure in the Sage (conda) environment.
+SAGE_ENV="${SAGE_ENV:-$HOME/miniforge3/envs/sage}"
+export PATH="$SAGE_ENV/bin:$PATH"
+exec python "$(dirname "$0")/mlrf_affine.py" "$@"

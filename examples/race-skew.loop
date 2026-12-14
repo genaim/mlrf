@@ -1,0 +1,13 @@
+# Race with z'=-2x. The first eigen-pair
+# direction is (1,0,-1), not a coordinate axis.
+# while (x>=y, y>=1) x'=2x, y'=3y, z'=-2x
+# expect: no
+B
+-1 1 0
+0 -1 0
+b
+0 -1
+U
+2 0 0
+0 3 0
+-2 0 0

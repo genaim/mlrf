@@ -1,0 +1,11 @@
+# Tiwari 2004. No blow-up, cones stabilize at
+# k=3, nonempty recurrent set (fixed point (-1,-2)), does not terminate.
+# while (x-y >= 1) x'=-x+y, y'=y
+# expect: no
+B
+-1 1
+b
+-1
+U
+-1 1
+0 1

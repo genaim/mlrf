@@ -1,0 +1,12 @@
+# bounded guard with a fixed point (x = 5): no MPhiRF, does not terminate
+# while (0 <= x <= 10) do x' = 10 - x
+# expect: no
+B
+-1
+1
+b
+0 10
+U
+-1
+c
+10

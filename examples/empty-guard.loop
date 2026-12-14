@@ -1,0 +1,12 @@
+# empty guard: depth 0
+# while (x >= 1, x <= 0) do x' = x
+# expect: yes 0
+B
+-1
+1
+b
+-1 0
+U
+1
+c
+0

@@ -1,0 +1,13 @@
+# Examples ex:race-orig, ex:race, ex:race-blowup
+# while (x1 >= x2, x2 >= 1) do x1'=2x1, x2'=3x2
+# expect: no
+B
+-1 1
+0 -1
+b
+0 -1
+U
+2 0
+0 3
+c
+0 0

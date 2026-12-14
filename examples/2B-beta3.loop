@@ -1,0 +1,15 @@
+# Example ex:2B with beta=3 [BG17]: minimal depth beta+1
+# while (x >= 1, y >= 1, x >= y, 2^beta y >= x) do x'=2x, y'=3y
+# expect: yes 4
+B
+-1 0
+0 -1
+-1 1
+1 -8
+b
+-1 -1 0 0
+U
+2 0
+0 3
+c
+0 0

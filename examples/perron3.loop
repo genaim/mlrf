@@ -1,0 +1,12 @@
+# Symmetric positive U with three irrational eigenvalues > 1.
+# Three blow-ups over a number field of degree 6.
+# while (x0+x1+x2 >= 1) x0'=2x0+x1+x2, x1'=x0+3x1+x2, x2'=x0+x1+4x2
+# expect: no
+B
+-1 -1 -1
+b
+-1
+U
+2 1 1
+1 3 1
+1 1 4

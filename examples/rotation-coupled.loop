@@ -1,0 +1,16 @@
+# An unguarded rotating plane (x1,x2) that feeds into the ranked part via
+# x3' = x3 + x4 + x1. No eigen-pair, and the largest N-invariant subspace of
+# lineality(G) is {0}. The cones stabilize at C_6 = C_7.
+# while (x3 >= 0) do x1'=x1-x2, x2'=x1+x2, x3'=x3+x4+x1, x4'=x4-1
+# expect: yes 4
+B
+0 0 -1 0
+b
+0
+U
+1 -1 0 0
+1 1 0 0
+1 0 1 1
+0 0 0 1
+c
+0 0 0 -1

@@ -1,0 +1,12 @@
+# Examples ex:bra06, ex:bra06-blowup (Braverman 2006): irrational eigen-pair
+# while (4x1+x2 >= 1) do x1'=-2x1+4x2, x2'=4x1
+# expect: no
+B
+-4 -1
+b
+-1
+U
+-2 4
+4 0
+c
+0 0

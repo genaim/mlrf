@@ -1,0 +1,14 @@
+# Equality in the guard. One blow-up, LRF.
+# while (y = 1, x >= 1) x'=2x, y'=3
+# expect: yes 1
+B
+0 1
+0 -1
+-1 0
+b
+1 -1 -1
+U
+2 0
+0 0
+c
+0 3

@@ -1,0 +1,14 @@
+# Jordan block U=[[2,-2],[0,2]]. The loop terminates but has no MPhiRF.
+# Two blow-ups, both with mu=2.
+# while (x>=2, y>=1) x'=2x-2y+2, y'=2y
+# expect: no
+B
+-1 0
+0 -1
+b
+-2 -1
+U
+2 -2
+0 2
+c
+2 0

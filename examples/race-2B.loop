@@ -1,0 +1,21 @@
+# Race (x,y) of Example ex:race plus Example ex:2B with beta=6 on (w,z).
+# The cones C_k of the original loop never stabilize (x >= 2^(k-1) y),
+# although R_7 is already empty, so Step 2 of the procedure does not stop
+# without the two blow-ups: e1 (mu=2), then y (mu=3).
+# while (x>=y, y>=1, w>=z, 64z>=w, z>=1) x'=2x, y'=3y, w'=2w, z'=3z
+# expect: yes 7
+B
+-1 1 0 0
+0 -1 0 0
+0 0 -1 1
+0 0 1 -64
+0 0 0 -1
+b
+0 -1 0 0 -1
+U
+2 0 0 0
+0 3 0 0
+0 0 2 0
+0 0 0 3
+c
+0 0 0 0

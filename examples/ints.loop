@@ -1,0 +1,16 @@
+# Example ex:ints [BG17]: no MPhiRF over QQ; over ZZ (run with --int) minimal depth 1
+# while (x2-x1 <= 0, x1+x2 >= 1, x3 >= 0) do x1'=x1, x2'=x2-2x1+1, x3'=x3+10x2+9
+# expect: no
+# expect-int: yes 1
+B
+-1 1 0
+-1 -1 0
+0 0 -1
+b
+0 -1 0
+U
+1 0 0
+-2 1 0
+0 10 1
+c
+0 1 9

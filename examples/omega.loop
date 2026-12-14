@@ -1,0 +1,16 @@
+# Example ex:omega: terminates, but has no MPhiRF (two blow-ups)
+# while (x >= 0, y >= 0, x >= y, z+y >= 0) do x'=2x, y'=3y, z'=z-1+y
+# expect: no
+B
+-1 0 0
+0 -1 0
+-1 1 0
+0 -1 -1
+b
+0 0 0 0
+U
+2 0 0
+0 3 0
+0 1 1
+c
+0 0 -1
