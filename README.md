@@ -113,33 +113,6 @@ a comment. For example, `while (x1 >= x2, x2 >= 1) do x1'=2x1, x2'=3x2`:
   the procedure separately from the cross-check. For *no* answers, it checks that there
   is no nested MΦRF of any depth up to 6 (`--bound`).
 
-Status (2026-11-21): all 28 example runs pass. On 2200 random loops (seeds
-1–4) there were 0 mismatches. Of these, 683 needed blow-ups, and 193 of
-those were irrational.
-
-Status (2026-12-04, after the lazy field extension): all example runs pass.
-`random_check.py 1000 1`: 530 yes, 470 no, 269 with blow-ups (63
-irrational), 0 mismatches, 0.005s per loop on average (0.1s max).
-4 variables (200 loops): 0 mismatches, 0.015s on average. 5–6 variables
-(100 loops): 0 mismatches, 0.02s on average. With 8 variables, a loop that
-needs several irrational eigenvalues of degree 8 can take more than 30s.
-
-Status (2026-12-11, after switching to Step 2 with the test R_{d+1} = R_d):
-all 28 example runs pass. The three random runs of the paper,
-`random_check.py 1000 1`, `random_check.py 200 2 --vars 4 --cons 2-4` and
-`random_check.py 100 4 --vars 5-6 --cons 3-6`, give the same answers as
-before (530/470, 125/75, 73/27, max depths 8, 11, 7) and 0 mismatches.
-Median of five runs with `--no-check`: 6.75s, 3.88s and 2.61s in total,
-0.17s, 0.22s and 0.64s at most per loop. Timings on this laptop vary by up
-to a factor of 2 between runs.
-
-Status (2026-12-12, after splitting into Step 2 (existence, one LP on the
-final loop) and Step 3 (depth on the input loop)): all 28 example runs pass.
-On the three random runs of the paper (1300 loops), the new and the previous
-version give the same answers and the same minimal depths, loop by loop, and
-the BG17 cross-check gives 0 mismatches. Median of five runs with
-`--no-check`: 5.37s, 3.27s and 2.53s in total, 0.13s, 0.19s and 0.64s at
-most per loop.
 
 ## Files
 
